@@ -33,8 +33,6 @@ This project is a multi-page landing site for an imaginary clothing store. It in
     main.js
     products.js
     contact.js
-  robots.txt
-  sitemap.xml
 ```
 
 ## Technologies Used
@@ -62,14 +60,12 @@ Run Lighthouse after deployment and update this section with the final scores.
 - Skip link for keyboard users
 - Proper heading structure
 - Button and form labels
-- `aria-live` output for form feedback
 - Theme and navigation controls are keyboard accessible
 
 ## Performance Optimizations
 
 - Small dependency-free codebase
 - Simple CSS and JavaScript
-- Local JSON file instead of a large API response
 - Minimal layout complexity
 
 ## Known Limitations
@@ -80,11 +76,9 @@ Run Lighthouse after deployment and update this section with the final scores.
 
 ## Future Improvements
 
-- Connect the forms to a real API
 - Add real product images
 - Add pagination for products
 - Add server-side validation
 
 ## Live Deployment Link
-
-Add the GitHub Pages URL here after deployment.
+to be added ,  pending....
