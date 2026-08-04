@@ -81,4 +81,6 @@ Run Lighthouse after deployment and update this section with the final scores.
 - Add server-side validation
 
 ## Live Deployment Link
-to be added ,  pending....
+
+**Live Link:**
+https://ayushshuklaaxeno.github.io/landingPage/
