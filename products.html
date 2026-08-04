@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse clothing products with search, filtering, sorting, and JSON rendering.">
+  <meta name="theme-color" content="#f6f2ec">
+  <title>Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html" aria-label="Threadline home">
+        <span class="brand-mark">T</span>
+        <span class="brand-text">Threadline</span>
+      </a>
+
+      <button class="icon-button nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Products</p>
+          <h1>Clothing items list</h1>
+          <p class="lead">Search, filter, and sort the items below. The data is loaded from a JSON file.</p>
+        </div>
+
+        <div class="controls" aria-label="Product controls">
+          <label>
+            <span class="sr-only">Search products</span>
+            <input type="search" data-search placeholder="Search products">
+          </label>
+          <label>
+            <span class="sr-only">Filter by category</span>
+            <select data-filter>
+              <option value="all">All categories</option>
+            </select>
+          </label>
+          <label>
+            <span class="sr-only">Sort products</span>
+            <select data-sort>
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="results-count" data-results-count></p>
+        <div class="products-layout" data-products-grid aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-meta">
+      <p>&copy; <span data-current-year></span> Threadline.</p>
+      <p><a href="contact.html">Get in touch</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/products.js"></script>
+</body>
+</html>
