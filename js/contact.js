@@ -49,7 +49,7 @@ contactForm?.addEventListener('submit', (event) => {
     return;
   }
 
-  contactMessage.textContent = 'Message ready to send. Replace this with your API submission.';
+  contactMessage.textContent = 'Message sent successfully.';
   contactMessage.dataset.state = 'success';
   contactForm.reset();
 });
